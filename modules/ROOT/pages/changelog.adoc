@@ -1,6 +1,12 @@
 = Changelog
 :description: Bonita Test Toolkit changelog release note
 
+== 3.1.1
+
+=== Bugfixes
+
+* Fix reading the variables of an archived task: the archived task could be looked up by a wrong id and return another task's variables.
+
 == 3.1.0
 
 === New features
